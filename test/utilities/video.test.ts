@@ -16,6 +16,10 @@ const { getVideosInDirectory, stripVideoMetadata, videoHasMetadata } =
 	await import('../../src/lib/utilities/video')
 
 const mockedExeca = vi.mocked(execa)
+// Partial execa result, since videoHasMetadata only reads stdout and stderr
+const typedMockedExeca = mockedExeca as unknown as {
+	mockResolvedValueOnce: (value: { stderr: string; stdout: string }) => void
+}
 
 describe('getVideosInDirectory', () => {
 	let temporaryDirectory: string
@@ -65,22 +69,19 @@ describe('getVideosInDirectory', () => {
 
 describe('videoHasMetadata', () => {
 	it('returns true when stdout contains creation_time', async () => {
-		// @ts-expect-error - partial mock of execa result
-		mockedExeca.mockResolvedValueOnce({ stderr: '', stdout: 'creation_time=2024-01-01' })
+		typedMockedExeca.mockResolvedValueOnce({ stderr: '', stdout: 'creation_time=2024-01-01' })
 
 		expect(await videoHasMetadata('test.mp4')).toBe(true)
 	})
 
 	it('returns true when stderr contains creation_time', async () => {
-		// @ts-expect-error - partial mock of execa result
-		mockedExeca.mockResolvedValueOnce({ stderr: 'creation_time=2024-01-01', stdout: '' })
+		typedMockedExeca.mockResolvedValueOnce({ stderr: 'creation_time=2024-01-01', stdout: '' })
 
 		expect(await videoHasMetadata('test.mp4')).toBe(true)
 	})
 
 	it('returns false when no creation_time present', async () => {
-		// @ts-expect-error - partial mock of execa result
-		mockedExeca.mockResolvedValueOnce({ stderr: 'some other output', stdout: 'encoder=h264' })
+		typedMockedExeca.mockResolvedValueOnce({ stderr: 'some other output', stdout: 'encoder=h264' })
 
 		expect(await videoHasMetadata('test.mp4')).toBe(false)
 	})
