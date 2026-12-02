@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 (Node.js support requirements have sometimes increased in minor or patch releases.)
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.22] - 2026-12-02
+
+### Documentation
+
+- Add a historical changelog, link it from the README, and update the contributing guidance on unsolicited pull requests and changelog maintenance.
+
+### Maintenance
+
+- Raise the minimum lognow runtime dependency version to 0.8.9.
+- Generate changelog entries during release version bumps with chagent 0.9 and upgrade the GitHub release-notes action to v3.
+- Refresh development dependencies, including shared-config, brewpub, mdat’s CLI help plugin, tsdown, and Vitest. Adopt shared lint defaults and update the video metadata test mocks for stricter lint rules.
+- Update pnpm to 12.25.1, refresh dependency-age exemptions, remove the obsolete unrs-resolver build approval, and allow pnpm to install the tsdown agent skill.
+- Refresh GitHub Actions for CI, repository metadata synchronization, automated dependency updates, and release publishing.
+
 ## [1.0.21] - 2026-11-02
 
 ### Documentation
@@ -293,3 +309,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.0.19]: https://github.com/kitschpatrol/vidup/compare/v1.0.18...v1.0.19
 [1.0.20]: https://github.com/kitschpatrol/vidup/compare/v1.0.19...v1.0.20
 [1.0.21]: https://github.com/kitschpatrol/vidup/compare/v1.0.20...v1.0.21
+[1.0.22]: https://github.com/kitschpatrol/vidup/compare/v1.0.21...v1.0.22
