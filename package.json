@@ -55,7 +55,7 @@
 		"execa": "^10.2.1",
 		"ffmpeg-static": "^5.3.0",
 		"hasha": "^7.0.0",
-		"lognow": "^0.8.7",
+		"lognow": "^0.8.9",
 		"lowdb": "^7.0.1",
 		"ora": "^10.0.0",
 		"pretty-ms": "^10.0.0",
@@ -64,19 +64,19 @@
 	},
 	"devDependencies": {
 		"@arethetypeswrong/core": "^0.18.5",
-		"@kitschpatrol/chagent": "^0.5.0",
-		"@kitschpatrol/shared-config": "^8.14.0",
+		"@kitschpatrol/chagent": "^0.9.0",
+		"@kitschpatrol/shared-config": "^8.15.0",
 		"@types/node": "~24.13.6",
-		"brewpub": "^0.5.0",
+		"brewpub": "^0.5.2",
 		"bumpp": "^12.3.0",
-		"mdat-plugin-cli-help": "^3.4.1",
+		"mdat-plugin-cli-help": "^3.4.3",
 		"publint": "^0.3.25",
 		"shx": "^0.4.0",
-		"tsdown": "^0.23.4",
+		"tsdown": "^0.23.7",
 		"typescript": "~6.0.3",
-		"vitest": "^5.0.5"
+		"vitest": "^5.1.2"
 	},
-	"packageManager": "pnpm@12.23.0",
+	"packageManager": "pnpm@12.25.1",
 	"engines": {
 		"node": "^24.16.0 || >=26.3.0"
 	}
