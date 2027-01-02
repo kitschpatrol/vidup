@@ -9,6 +9,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.0.23] - 2027-01-01
+
+### Changed
+
+- Widen the `setLogger` parameter type to accept Node.js writable streams directly.
+
+### Fixed
+
+- Update lognow to 0.9.1 so CLI logs default to plain, unwrapped text when `stderr` is piped or redirected.
+
+### Documentation
+
+- Credit brewpub in the README for publishing the Homebrew formula.
+
+### Maintenance
+
+- Raise the minimum yargs runtime dependency version to 18.2.1.
+- Refresh development dependencies, including chagent, shared-config, mdat’s CLI help plugin, and tsdown.
+- Update pnpm to 12.31.0, migrate the ESLint 10 peer dependency exception for eslint-plugin-jsx-a11y to a `:peer` override, and remove obsolete dependency-age exemptions.
+- Refresh GitHub Actions for CI, repository metadata synchronization, automated dependency updates, and release publishing.
+- Use `git merge-base --is-ancestor` to verify that release tags are on the default branch before publishing GitHub releases.
+- Update the MIT license copyright year to 2027.
+
 ## [1.0.22] - 2026-12-02
 
 ### Documentation
@@ -310,3 +333,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.0.20]: https://github.com/kitschpatrol/vidup/compare/v1.0.19...v1.0.20
 [1.0.21]: https://github.com/kitschpatrol/vidup/compare/v1.0.20...v1.0.21
 [1.0.22]: https://github.com/kitschpatrol/vidup/compare/v1.0.21...v1.0.22
+[1.0.23]: https://github.com/kitschpatrol/vidup/compare/v1.0.22...v1.0.23
